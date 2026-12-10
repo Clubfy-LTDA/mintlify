@@ -43,12 +43,6 @@
     "prompt": "Buscar na ajuda"
   },
   "navbar": {
-    "links": [
-      {
-        "label": "Fale com a gente",
-        "href": "https://clubfy.me/fale-com-a-gente"
-      }
-    ],
     "primary": {
       "type": "button",
       "label": "Criar minha comunidade",
