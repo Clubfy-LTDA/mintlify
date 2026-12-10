@@ -1,7 +1,12 @@
-# Mintlify automatically ignores these files and directories:
+# O Mintlify já ignora sozinho:
 # .git, .github, .claude, .agents, .idea, node_modules,
 # README.md, LICENSE.md, CHANGELOG.md, CONTRIBUTING.md
 
-# Draft content
+# Instruções internas, não são páginas da central.
+# Sem estas linhas viram rota pública (/AGENTS).
+AGENTS.md
+LICENSE
+
+# Rascunhos
 drafts/
 *.draft.mdx

@@ -1,73 +1,176 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "version": 2,
-  "name": "Mintlify Starter Kit",
+  "theme": "aspen",
+  "name": "Clubfy",
+  "description": "Central de Ajuda do Clubfy: guias para gestores de comunidades, membros e participantes de eventos.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#FF5B1F",
+    "light": "#FF8252",
+    "dark": "#E8430F"
   },
-  "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
+  "background": {
+    "color": {
+      "light": "#FBF6F1",
+      "dark": "#23262E"
+    }
+  },
+  "appearance": {
+    "default": "light"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Outfit",
+      "weight": 500
+    },
+    "body": {
+      "family": "Inter",
+      "weight": 400
     }
   },
   "logo": {
     "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "dark": "/logo/dark.svg",
+    "href": "https://clubfy.me"
+  },
+  "favicon": "/favicon.svg",
+  "seo": {
+    "metatags": {
+      "og:locale": "pt_BR",
+      "og:site_name": "Clubfy"
+    }
+  },
+  "search": {
+    "prompt": "Buscar na ajuda"
   },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "label": "Fale com a gente",
+        "href": "https://clubfy.me/fale-com-a-gente"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Criar minha comunidade",
+      "href": "https://clubfy.me/para-gestores"
     }
+  },
+  "navigation": {
+    "languages": [
+      {
+        "language": "pt-BR",
+        "tabs": [
+          {
+            "tab": "Início",
+            "pages": [
+              "index"
+            ]
+          },
+          {
+            "tab": "Para gestores",
+            "groups": [
+              {
+                "group": "Primeiros passos",
+                "pages": [
+                  "gestores/introducao"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Para membros e participantes",
+            "groups": [
+              {
+                "group": "Primeiros passos",
+                "pages": [
+                  "participantes/introducao"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
   },
   "contextual": {
     "options": [
       "copy",
       "view",
       "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+      "claude"
     ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "instagram": "https://www.instagram.com/clubfyme/"
+    },
+    "links": [
+      {
+        "header": "Produto",
+        "items": [
+          {
+            "label": "Comunidades",
+            "href": "https://clubfy.me/produto/comunidades"
+          },
+          {
+            "label": "Eventos",
+            "href": "https://clubfy.me/produto/eventos"
+          },
+          {
+            "label": "Mensalidade",
+            "href": "https://clubfy.me/produto/mensalidade"
+          },
+          {
+            "label": "Planos",
+            "href": "https://clubfy.me/para-gestores#planos"
+          }
+        ]
+      },
+      {
+        "header": "Para quem é",
+        "items": [
+          {
+            "label": "Associações",
+            "href": "https://clubfy.me/para/associacoes"
+          },
+          {
+            "label": "Federações",
+            "href": "https://clubfy.me/para/federacoes-e-nucleos"
+          },
+          {
+            "label": "Tecnologia",
+            "href": "https://clubfy.me/para/comunidades-de-tecnologia"
+          },
+          {
+            "label": "Grupos de interesse",
+            "href": "https://clubfy.me/para/grupos-de-interesse"
+          }
+        ]
+      },
+      {
+        "header": "Clubfy",
+        "items": [
+          {
+            "label": "Fale com a gente",
+            "href": "https://clubfy.me/fale-com-a-gente"
+          },
+          {
+            "label": "Termos de uso",
+            "href": "https://clubfy.me/termos"
+          },
+          {
+            "label": "Privacidade",
+            "href": "https://clubfy.me/privacidade"
+          }
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/quickstart",
+      "destination": "/",
+      "permanent": true
     }
-  }
+  ]
 }
